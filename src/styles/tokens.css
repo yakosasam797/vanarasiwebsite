@@ -1,0 +1,135 @@
+/* ========================================
+   VARANASHI — CONSCIOUS LIVING
+   Design Tokens · The Slowness Aesthetic
+   ======================================== */
+
+:root {
+  /* ── Palette · Earth & Warmth ── */
+  --color-soil:         #1e1a14;
+  --color-soil-mid:     #2c2418;
+  --color-bark:         #3a3024;
+  --color-moss:         #4a5d3a;
+  --color-moss-muted:   #5a6e4d;
+  --color-sage:         #8a9a7a;
+  --color-sage-light:   #a8b69c;
+  --color-clay:         #a0816c;
+  --color-clay-light:   #c4a68d;
+  --color-terracotta:   #b67352;
+  --color-gold:         #b89d5a;
+  --color-gold-warm:    #d4b870;
+  --color-stone:        #7a7067;
+  --color-stone-light:  #9e968e;
+  --color-linen:        #ece5d5;
+  --color-cream:        #f4ede0;
+  --color-parchment:    #faf6ef;
+  --color-ivory:        #fefcf8;
+  --color-white:        #fffefa;
+  --color-black:        #110e0a;
+
+  /* Functional */
+  --color-text:         var(--color-soil);
+  --color-text-muted:   var(--color-stone);
+  --color-text-light:   var(--color-stone-light);
+  --color-bg:           var(--color-parchment);
+  --color-bg-alt:       var(--color-cream);
+  --color-bg-warm:      var(--color-linen);
+  --color-accent:       var(--color-moss);
+  --color-accent-warm:  var(--color-terracotta);
+
+  /* ── Typography · Literary ── */
+  --font-serif:    'Cormorant Garamond', 'Garamond', 'Georgia', serif;
+  --font-sans:     'DM Sans', 'Helvetica Neue', 'Arial', sans-serif;
+  --font-mono:     'JetBrains Mono', monospace;
+
+  --text-xs:     0.75rem;    /* 12px */
+  --text-sm:     0.8125rem;  /* 13px */
+  --text-base:   1rem;       /* 16px */
+  --text-lg:     1.125rem;   /* 18px */
+  --text-xl:     1.25rem;    /* 20px */
+  --text-2xl:    1.5rem;     /* 24px */
+  --text-3xl:    2rem;       /* 32px */
+  --text-4xl:    2.75rem;    /* 44px */
+  --text-5xl:    3.5rem;     /* 56px */
+  --text-6xl:    4.5rem;     /* 72px */
+  --text-hero:   clamp(3.25rem, 7vw, 6rem);
+  --text-display: clamp(2.25rem, 4.5vw, 3.5rem);
+
+  --weight-light:    300;
+  --weight-regular:  400;
+  --weight-medium:   500;
+  --weight-semibold: 600;
+
+  --leading-none:     1;
+  --leading-tight:    1.1;
+  --leading-snug:     1.25;
+  --leading-normal:   1.6;
+  --leading-relaxed:  1.8;
+  --leading-loose:    2;
+
+  --tracking-tighter: -0.03em;
+  --tracking-tight:   -0.015em;
+  --tracking-normal:  0em;
+  --tracking-wide:    0.06em;
+  --tracking-wider:   0.12em;
+  --tracking-widest:  0.2em;
+
+  /* ── Spacing · Generous Breathing Room ── */
+  --space-1:  0.25rem;
+  --space-2:  0.5rem;
+  --space-3:  0.75rem;
+  --space-4:  1rem;
+  --space-5:  1.5rem;
+  --space-6:  2rem;
+  --space-7:  2.5rem;
+  --space-8:  3rem;
+  --space-10: 4rem;
+  --space-12: 5rem;
+  --space-16: 8rem;
+  --space-20: 10rem;
+  --space-24: 12rem;
+  --space-32: 16rem;
+
+  --section-pad:    clamp(6rem, 12vh, 12rem);
+  --section-pad-sm: clamp(4rem, 8vh, 7rem);
+
+  /* ── Layout ── */
+  --container-max:     1200px;
+  --container-narrow:  820px;
+  --container-text:    640px;
+  --container-wide:    1400px;
+
+  /* ── Borders & Radius ── */
+  --radius-sm:   4px;
+  --radius-md:   8px;
+  --radius-lg:   16px;
+  --radius-xl:   24px;
+  --radius-full: 9999px;
+
+  /* ── Shadows · Soft & Organic ── */
+  --shadow-xs:   0 1px 2px rgba(30, 26, 20, 0.04);
+  --shadow-sm:   0 2px 8px rgba(30, 26, 20, 0.06);
+  --shadow-md:   0 6px 20px rgba(30, 26, 20, 0.08);
+  --shadow-lg:   0 16px 48px rgba(30, 26, 20, 0.10);
+  --shadow-xl:   0 28px 72px rgba(30, 26, 20, 0.14);
+
+  /* ── Animation · Meditative Pacing ── */
+  --ease-out:       cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out:    cubic-bezier(0.65, 0, 0.35, 1);
+  --ease-organic:   cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  --ease-gentle:    cubic-bezier(0.4, 0, 0.2, 1);
+
+  --dur-fast:       400ms;
+  --dur-normal:     800ms;
+  --dur-slow:       1200ms;
+  --dur-reveal:     1400ms;
+  --dur-drift:      20000ms;  /* Ken Burns / slow drift */
+  --dur-breathe:    6000ms;   /* Breathing pulse */
+
+  /* ── Z-Index ── */
+  --z-base:     1;
+  --z-above:    10;
+  --z-nav:      100;
+  --z-overlay:  200;
+  --z-modal:    300;
+  --z-grain:    9999;
+}

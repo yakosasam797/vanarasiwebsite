@@ -1,0 +1,13 @@
+{
+  "name": "varanashi-conscious-living",
+  "version": "1.0.0",
+  "description": "Varanashi — Conscious Living. A contemplative redesign of varanashi.com",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^5.4.0"
+  }
+}
